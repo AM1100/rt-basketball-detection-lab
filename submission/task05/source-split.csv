@@ -1,0 +1,4 @@
+split,video_sources
+train,plos01 plos02 plos03 plos06 plos07 plos09
+val,rt
+test,jackson

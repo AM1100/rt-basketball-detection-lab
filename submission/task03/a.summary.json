@@ -1,0 +1,30 @@
+{
+  "weights": "/home/yang/Documents/Codex/2026-11-13/https-gcnhkq914dqv-feishu-cn-wiki-joxswv4pzipcdckvl0mcqknhnag/work/nov28/nn/yolo11n.pt",
+  "imgsz": 640,
+  "conf": 0.1,
+  "split": "val",
+  "match_iou": 0.5,
+  "groups": {
+    "regular": {
+      "frames": 10,
+      "hits": 3,
+      "misses": 7,
+      "false_alarm_frames": 0,
+      "extra_boxes": 0
+    },
+    "edge": {
+      "frames": 2,
+      "hits": 1,
+      "misses": 1,
+      "false_alarm_frames": 0,
+      "extra_boxes": 0
+    },
+    "empty": {
+      "frames": 2,
+      "hits": 0,
+      "misses": 0,
+      "false_alarm_frames": 0,
+      "extra_boxes": 0
+    }
+  }
+}

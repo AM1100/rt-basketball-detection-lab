@@ -1,0 +1,18 @@
+{
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "ultralytics": "8.3.232",
+  "cv2": "4.11.0",
+  "numpy": "1.26.4",
+  "onnx": "1.19.1",
+  "onnxruntime": "1.32.0",
+  "python": "3.12.15",
+  "executable": "/home/yang/Documents/Codex/2026-11-13/https-gcnhkq914dqv-feishu-cn-wiki-joxswv4pzipcdckvl0mcqknhnag/work/nov28/nn/.venv/bin/python",
+  "kernel": "7.0.0-44-generic",
+  "torch_cuda_available": false,
+  "onnx_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "device": "CPU"
+}

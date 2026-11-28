@@ -1,0 +1,45 @@
+{
+  "weights": "yolo11n.pt",
+  "export": {
+    "format": "onnx",
+    "imgsz": 416,
+    "batch": 1,
+    "dynamic": false,
+    "simplify": false,
+    "half": false,
+    "opset": 17,
+    "nms": false,
+    "device": "cpu"
+  },
+  "conf": 0.1,
+  "rect": false,
+  "category": "sports ball",
+  "shape": [
+    1,
+    3,
+    416,
+    416
+  ],
+  "pt_shapes": [
+    [
+      1,
+      3,
+      416,
+      416
+    ],
+    [
+      1,
+      3,
+      416,
+      416
+    ],
+    [
+      1,
+      3,
+      416,
+      416
+    ]
+  ],
+  "preprocess": "same Ultralytics letterbox, resize, pad, RGB/NCHW and division by 255",
+  "checker": "passed"
+}

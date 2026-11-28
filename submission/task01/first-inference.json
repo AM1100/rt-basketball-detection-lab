@@ -1,0 +1,23 @@
+{
+  "weight": "yolo11n.pt",
+  "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "source": "dataset-curated/images/val/rt-100.jpg",
+  "device": "cpu",
+  "imgsz": 640,
+  "conf": 0.25,
+  "category": "sports ball",
+  "elapsed_ms": 46.58,
+  "detections": [
+    {
+      "bbox_xyxy": [
+        139.40557861328125,
+        390.478515625,
+        260.4737243652344,
+        516.735595703125
+      ],
+      "class": "sports ball",
+      "confidence": 0.5129055976867676
+    }
+  ],
+  "command": "PYTHONPATH=. python submission/build_results.py 1"
+}
